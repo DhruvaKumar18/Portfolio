@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="cursor"></div>
+
+<div id="header">
+    <div class="container">
+        <nav>
+            <img src="My_images/logo2.png" class="logo">
+            <ul>
+                <li><a href="#header">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#about">Skills</a></li>
+                <li><a href="#project-section">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <!-- <i class="fa-solid fa-list"></i> -->
+        </nav>
+
+        <div class="head-text">
+            <h1>Hi, I'm <span>Dhruvakumar</span></h1>
+        </div>
+    </div>
+</div>
+
+<div id="about">
+    <div class="container">
+        <div class="row">
+
+            <div class="left">
+                <img src="My_images/DK-Photo.jpg">
+            </div>
+
+            <div class="right">
+                <h1 class="sub-title">About me</h1>
+                <p style="padding-top: 30px;">
+                    Enthusiastic and detail-oriented Computer Science and Engineering student with strong foundations
+                    in programming, data structures, algorithms, and software development. Skilled in Python and Java.
+                    Passionate about AI, ML, Cloud Computing, and IoT.
+                </p>
+
+                <div class="tab-titles">
+                    <p class="tab-links active-link" onclick="openTab(event, 'skills')">Skills</p>
+                    <p class="tab-links" onclick="openTab(event, 'project')">Projects</p>
+                    <p class="tab-links" onclick="openTab(event, 'education')">Education</p>
+                </div>
+
+                <div class="tab-content active-tab" id="skills">
+                    <ul>
+                        <li><span>UI/UX</span></li>
+                        <li><span>Python</span></li>
+                        <li><span>Java</span></li>
+                    </ul>
+                </div>
+
+                <div class="tab-content" id="project">
+                    <ul>
+                        <li><span>UI/UX</span><br>Designing web interface</li>
+                        <li><span>Python</span><br>Basic GUI Calculator</li>
+                        <li><span>Java</span><br>Banking System (OOPs)</li>
+                    </ul>
+                </div>
+
+                <div class="tab-content" id="education">
+                    <ul>
+                        <li><span>SSLC (10th)</span><br>77.2%</li>
+                        <li><span>PUC</span><br>86%</li>
+                        <li><span>B.E (CSE)</span><br>7.5 CGPA</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="projects" id="project-section">
+    <div class="container">
+        <h1 class="sub-title">My Projects</h1>
+
+        <div class="project-list">
+            <div>
+                <i class="fa-solid fa-code"></i>
+                <h2>Python</h2>
+                <p>GUI Calculator</p>
+                <a href="#">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-laptop"></i>
+                <h2>Portfolio Website</h2>
+                <p>A complete personal portfolio including skills, academics, and resume.</p>
+                <a href="#">Learn more</a>
+            </div>
+
+            <div>
+                <i class="fa-solid fa-piggy-bank"></i>
+                <h2>Banking System</h2>
+                <p>Developed using Java OOP concepts with account creation and transaction logic.</p>
+                <a href="#">Learn more</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="resume" id="resume">
+    <div class="container">
+        <h1 class="sub-title">My Resume</h1>
+        <div class="resume-list">
+            <img src="My_images/Resume_snap.png">
+
+            <a href="DhruvaResume.pdf" target="_blank">
+                <button class="view_button"><i class="fa-solid fa-eye"></i> View</button>
+            </a>
+
+            <a href="DhruvaResume.pdf" download>
+                <button class="download_button"><i class="fa-solid fa-download"></i> Download</button>
+            </a>
+        </div>
+    </div>
+</div>
+
+<div id="contact">
+    <div class="container">
+        <div class="contact_left">
+            <h1 class="sub-title">Contact Me</h1>
+            <p><i class="fa-solid fa-envelope"></i> dhruvakumarvm@gmail.com</p>
+            <p><i class="fa-solid fa-phone"></i> +919380362000</p>
+            
+            <div class="social-icons">
+                <a href="#"><i class="fa-solid fa-phone"></i></a>
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            </div>
+        </div>
+
+        <div class="contact_right">
+            <form action="contact_submit.php" method="POST">
+            <!-- <form> -->
+                <input type="text" name="Name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Ex: abc@gmail.com (Gmail Only)" required>
+                <textarea name="Message" rows="6" placeholder="Text your message" required></textarea>
+                <button type="submit" class="button">Submit</button>
+            </form>
+            <div id="message-status"></div>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        <p>Copyright &copy; Dhruva.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+<!-- <script>
+
+
+
+    function openTab(event, tabName) {
+        let tabLinks = document.getElementsByClassName("tab-links");
+        let tabContents = document.getElementsByClassName("tab-content");
+
+        for (let link of tabLinks) {
+            link.classList.remove("active-link");
+        }
+        for (let content of tabContents) {
+            content.classList.remove("active-tab");
+        }
+
+        event.currentTarget.classList.add("active-link");
+        document.getElementById(tabName).classList.add("active-tab");
+    }
+
+    // ---------------- CONTACT FORM VALIDATION ----------------
+    document.querySelector("form").addEventListener("submit", function(e) {
+        let name = document.querySelector("input[name='Name']").value.trim();
+        let email = document.querySelector("input[name='email']").value.trim();
+        let msg = document.querySelector("textarea[name='Message']").value.trim();
+
+        if (name === "" || email === "" || msg === "") {
+            alert("All fields are required!");
+            e.preventDefault();
+        } 
+        else if (!email.match(/^[a-zA-Z0-9._%+-]+@gmail\.com$/)) {
+            alert("Only Gmail addresses allowed!");
+            e.preventDefault();
+        }
+        // If validation passes, e.preventDefault() is NOT called, and the form submits to contact_submit.php
+    });
+
+    // ---------------- DOM EVENTS (Social Icons Hover - Cleaned up to rely on CSS) ----------------
+    // The CSS handles the hover effect, so we remove the conflicting inline styles.
+    // We target the parent <a> tags which is better practice.
+    let icons = document.querySelectorAll(".social-icons a");
+
+    icons.forEach(link => {
+        link.addEventListener("mouseover", function() {
+            // No inline styles here, let the CSS handle the transform and color change
+            // The original logic was adding inline styles which override CSS transitions.
+        });
+
+        link.addEventListener("mouseout", function() {
+            // No inline styles here
+        });
+    });
+
+    // ---------------- DYNAMIC SECTIONS ----------------
+    let boxes = document.querySelectorAll(".project-list div");
+
+    boxes.forEach(box => {
+        box.addEventListener("click", function() {
+            this.classList.toggle("open");
+        });
+    });
+
+    // ---------------- PHP Response Handling (NEW: Essential for displaying message) ----------------
+    document.addEventListener('DOMContentLoaded', function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const status = urlParams.get('status');
+        const message = urlParams.get('msg');
+        
+        // Target the correct div for message display
+        const statusDiv = document.getElementById('message-status'); 
+
+        if (status && message && statusDiv) {
+            // Decode the message and set the content
+            statusDiv.textContent = decodeURIComponent(message);
+            
+            // Apply the correct CSS class based on the status (assuming you have .message-success/.message-error in style.css)
+            if (status === 'success') {
+                statusDiv.className = 'message-success';
+            } else if (status === 'error') {
+                statusDiv.className = 'message-error';
+            }
+            
+            // Optional: Remove the parameters from the URL after displaying the message
+            // history.replaceState({}, document.title, window.location.pathname + window.location.hash);
+        }
+    });
+    
+    // ---------------- CURSOR TRACKING (Kept commented out) ----------------
+    // document.addEventListener("mousemove", function(e) {
+    //     let cursor = document.getElementById("cursor");
+    //     cursor.style.left = e.pageX + "px";
+    //     cursor.style.top = e.pageY + "px";
+    // });
+</script> -->
+
+</body>
+</html>
